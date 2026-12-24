@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Excel Data Analytics" width="100%"></p>
+<img width="1200" height="300" alt="excel-banner-2" src="https://github.com/user-attachments/assets/61b4ca61-be7c-4af9-b158-d8bb54ef0a3e" />
 
 <p align="center">
 <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
